@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Cart</h1>
+</header>
+
+<div class="cart-box">
+    <h2>Produk Dipilih</h2>
+    <p><strong>Nama Produk:</strong> <span id="nama"></span></p>
+    <p><strong>Harga:</strong> Rp <span id="harga"></span></p>
+
+    <button onclick="bayar()">Lanjut Pembayaran</button>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+document.getElementById("nama").textContent = params.get("produk");
+document.getElementById("harga").textContent = params.get("harga");
+
+function bayar(){
+    alert("Menuju halaman pembayaran...");
+    window.location.href = "payment.html";
+}
+</script>
+
+</body>
+</html>
