@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{min-height:100vh;display:flex;justify-content:center;align-items:center;background:linear-gradient(135deg,#0f172a,#1d4ed8,#38bdf8)}
+.container{width:380px;background:rgba(255,255,255,.12);backdrop-filter:blur(12px);padding:35px;border-radius:20px;box-shadow:0 15px 35px rgba(0,0,0,.25);color:#fff}
+.container h2{text-align:center;margin-bottom:25px;font-size:30px}
+.input-box{margin-bottom:18px}
+.input-box input{width:100%;padding:14px;border:none;border-radius:12px;outline:none;background:rgba(255,255,255,.2);color:#fff}
+.input-box input::placeholder{color:#e5e7eb}
+.options{display:flex;justify-content:space-between;font-size:14px;margin-bottom:18px}
+.options a{color:#fff;text-decoration:none}
+.register{text-align:center;margin-top:18px;font-size:14px}
+.register a{color:#fff;font-weight:bold;text-decoration:none}
+.btn{
+	transition: 0.3s;
+    display:block;
+    width:100%;
+    padding:14px;
+    text-align:center;
+    background:white;
+    color:#1d4ed8;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+	cursor:pointer;transition:.3s
+}
+.btn:hover{
+    transform: translateY(-5px);
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Login</h2>
+<div class="input-box"><input type="text" placeholder="Username"></div>
+<div class="input-box"><input type="password" placeholder="Password"></div>
+<div class="options">
+<label><input type="checkbox"> Remember</label>
+<a href="#">Lupa Password?</a>
+</div>
+<a href="index.html" class="btn">Login</a>
+<div class="register">Belum punya akun? <a href="#">Daftar</a></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hitung Diskon</title>
+</head>
+<body>
+
+    <h3>Hitung Diskon Produk</h3>
+    <label>Harga Asli (Rp):</label><br>
+    <input type="number" id="hargaAsli" placeholder="Contoh: 100000"><br><br>
+
+    <label>Diskon (%):</label><br>
+    <input type="number" id="diskon" placeholder="Contoh: 10"><br><br>
+
+    <button onclick="hitungDiskon()">Hitung</button>
+
+    <h4 id="hasil"></h4>
+
+    <script>
+        function hitungDiskon() {
+
+            let harga = parseFloat(document.getElementById('hargaAsli').value);
+            let diskon = parseFloat(document.getElementById('diskon').value);
+
+            if (isNaN(harga) || isNaN(diskon)) {
+                document.getElementById('hasil').innerHTML = "Masukkan angka yang valid";
+                return;
+            }
+
+            let jumlahDiskon = harga * (diskon / 100);
+            let hargaAkhir = harga - jumlahDiskon;
+
+            document.getElementById('hasil').innerHTML = 
+                "Potongan: Rp " + jumlahDiskon.toLocaleString('id-ID') + "<br>" +
+                "Harga Akhir: Rp " + hargaAkhir.toLocaleString('id-ID');
+        }
+    </script>
+
+</body>
+</html>
